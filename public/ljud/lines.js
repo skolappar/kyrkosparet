@@ -2,7 +2,6 @@ window.__ROST = {
  "Nivå ett. Tecken i vardagen. Titta på bilden och välj rätt svar.": "33f1d5d503",
  "Nivå två. Året och veckan. Vilken högtid eller dag handlar det om?": "fcfe72ed4d",
  "Nivå tre. Spår i samhället. Vad kommer från kristen tradition?": "7782567ee9",
- "Ett kors hänger på väggen i många svenska hem. Vad påminner det om?": "d0776042ee",
  "Rätt! Korset är kristendomens viktigaste tecken. Det påminner om att Jesus enligt kristen tro dog på ett kors och uppstod på den tredje dagen.": "5cca0c58ea",
  "Vad kallas huset med torn och klockor, där många svenskar döps, gifter sig och begravs?": "833e69882c",
  "Rätt! Kyrkan är en kristen byggnad. Där hålls gudstjänster, dop, vigslar och begravningar, och klockorna har i hundratals år ringt in till helg.": "b6df1a6546",
@@ -36,5 +35,6 @@ window.__ROST = {
  "Titta på bilden och försök en gång till.": "6c29a2b4cd",
  "Nivån är klar!": "a802d13e0d",
  "Alla nivåer är klara!": "0a0761ab3f",
- "Du kan spåren av kristendomen i Sverige.": "b9af9b24cc"
+ "Du kan spåren av kristendomen i Sverige.": "b9af9b24cc",
+ "Ett kors finns i nästan varje kyrka. Vad påminner det om?": "2fe455de01"
 };

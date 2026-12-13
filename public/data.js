@@ -13,8 +13,8 @@
   var U = [
     /* Nivå 1 – tecken i vardagen */
     { niva: 1, ritning: "kors",
-      fraga: "Ett kors hänger på väggen i många svenska hem. Vad påminner det om?",
-      alt: ["Att Jesus dog på ett kors och uppstod", "Att huset är byggt av trä", "Att man inte får gå ut i regn"], r: 0,
+      fraga: "Ett kors finns i nästan varje kyrka. Vad påminner det om?",
+      alt: ["Att Jesus dog på ett kors och uppstod", "Att kyrkan är byggd av trä", "Att man inte får gå ut i regn"], r: 0,
       forklaring: "Korset är kristendomens viktigaste tecken. Det påminner om att Jesus enligt kristen tro dog på ett kors och uppstod på den tredje dagen." },
     { niva: 1, ritning: "kyrka",
       fraga: "Vad kallas huset med torn och klockor, där många svenskar döps, gifter sig och begravs?",
